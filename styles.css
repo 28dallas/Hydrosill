@@ -78,28 +78,35 @@ textarea {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   min-width: 220px;
 }
 
 .brand-mark {
   display: grid;
   place-items: center;
-  width: 64px;
-  height: 64px;
+  width: 72px;
+  height: 72px;
+  padding: 8px;
   border-radius: 18px;
   background: #ffffff;
   box-shadow: 0 18px 45px rgba(10, 61, 98, 0.12);
   border: 1px solid rgba(15, 76, 145, 0.12);
   overflow: hidden;
+  box-sizing: border-box;
 }
 
 /* Logo image (SVG/PNG) */
 .brand-mark img {
-  width: 40px;
-  height: 40px;
   display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  margin: auto;
   object-fit: contain;
+  object-position: 50% 50%;
+  transform: translateX(-2px);
 }
 
 /* If you still use inline SVG mark in some pages */
@@ -863,6 +870,7 @@ cite {
 .social-links a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   min-height: 44px;
   padding: 0 14px;
   border: 1px solid var(--line);
@@ -870,6 +878,20 @@ cite {
   background: var(--base);
   color: var(--blue);
   font-weight: 800;
+}
+
+/* Social icon buttons (used on Contact and Footer) */
+.social-links a.social-link {
+  width: 44px;
+  padding: 0;
+  border-radius: 999px;
+}
+
+.social-links a.social-link img {
+  width: 20px;
+  height: 20px;
+  display: block;
+  object-fit: contain;
 }
 
 .social-links {
@@ -945,6 +967,58 @@ cite {
   flex-wrap: wrap;
   gap: 14px;
   padding-top: 6px;
+}
+
+.site-footer .footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.site-footer .footer-brand img {
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.site-footer .footer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.site-footer .social-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.site-footer .social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.site-footer .social-link:hover,
+.site-footer .social-link:focus {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.site-footer .social-link svg {
+  width: 18px;
+  height: 18px;
+  display: block;
 }
 
 .site-footer a {
