@@ -531,8 +531,27 @@ h1 {
   box-shadow: 0 8px 24px rgba(6, 40, 63, 0.08);
 }
 
+.team-photo,
 .team-grid img {
   height: 260px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.photo-placeholder {
+  display: block;
+}
+
+.photo-placeholder--blue {
+  background: linear-gradient(135deg, #4facfe 0%, #667eea 100%);
+}
+
+.photo-placeholder--pink {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.photo-placeholder--green {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
 }
 
 .team-grid h3,
