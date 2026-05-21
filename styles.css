@@ -552,6 +552,47 @@ h1 {
   color: var(--muted);
 }
 
+.how-it-works {
+  background: #eef4f8;
+}
+
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.how-step {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 22px 20px;
+  box-shadow: 0 8px 24px rgba(6, 40, 63, 0.06);
+}
+
+.how-num {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--teal);
+  color: var(--white);
+  font-weight: 1000;
+  margin-bottom: 12px;
+}
+
+.how-step h3 {
+  margin: 0 0 10px;
+  color: var(--blue);
+  font-size: 1.35rem;
+}
+
+.how-step p {
+  margin: 0;
+  color: var(--muted);
+}
+
 .why-grid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
