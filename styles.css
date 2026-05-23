@@ -25,6 +25,7 @@ body {
   color: var(--charcoal);
   background: var(--base);
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 img {
@@ -973,6 +974,8 @@ cite {
   background: var(--base);
   color: var(--blue);
   font-weight: 800;
+  overflow-wrap: anywhere;
+  text-align: center;
 }
 
 /* Social icon buttons (used on Contact and Footer) */
@@ -1198,11 +1201,16 @@ cite {
   .guarantee-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 760px) {
   .site-header {
     min-height: 68px;
+    padding: 10px 14px;
   }
 
   .brand {
@@ -1213,14 +1221,18 @@ cite {
     font-size: 1rem;
   }
 
+  .brand small {
+    font-size: 0.66rem;
+  }
+
   .brand-mark {
     width: 40px;
     height: 40px;
   }
 
   .hero {
-    min-height: 88vh;
-    padding: 80px 18px 74px;
+    min-height: 78vh;
+    padding: 64px 18px 62px;
   }
 
   .hero-overlay {
@@ -1228,7 +1240,17 @@ cite {
   }
 
   h1 {
-    font-size: clamp(3.1rem, 16vw, 5.2rem);
+    font-size: clamp(2.35rem, 13vw, 4rem);
+  }
+
+  .hero h1,
+  .page-hero h1 {
+    font-size: clamp(2.15rem, 12vw, 3.35rem);
+  }
+
+  .page-hero {
+    min-height: 44vh;
+    padding: 76px 18px 44px;
   }
 
   .hero-actions,
@@ -1246,6 +1268,7 @@ cite {
   .service-grid:not(.compact),
   .split,
   .team-grid,
+  .how-grid,
   .guarantee-grid,
   .testimonial-grid,
   .project-grid,
@@ -1264,6 +1287,46 @@ cite {
     grid-template-columns: 1fr 1fr;
   }
 
+  .section {
+    padding: 48px 18px;
+  }
+
+  .section-heading {
+    margin-bottom: 24px;
+  }
+
+  .section-heading h2,
+  .split h2,
+  .contact-info h2,
+  .cta-banner h2 {
+    font-size: clamp(1.9rem, 10vw, 2.75rem);
+  }
+
+  .service-card,
+  .how-step,
+  .guarantee-item,
+  blockquote,
+  .quote-form,
+  .coverage-map {
+    padding: 18px;
+  }
+
+  .project-tools {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-btn {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .cta-banner {
+    margin: 0;
+    border-radius: 0;
+    padding: 34px 18px;
+  }
+
   .gallery-grid {
     column-count: 1;
   }
@@ -1276,7 +1339,9 @@ cite {
 
   .whatsapp-float {
     right: 14px;
-    bottom: 78px;
+    bottom: 74px;
+    min-height: 48px;
+    padding: 0 14px;
   }
 
   .mobile-call {
@@ -1292,5 +1357,43 @@ cite {
     color: var(--white);
     font-weight: 1000;
     box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+  }
+}
+
+@media (max-width: 420px) {
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+    padding: 5px;
+  }
+
+  .nav-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .stats-strip div {
+    padding: 22px 16px;
+  }
+
+  .why-grid,
+  .project-tools {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid figure img,
+  .gallery-grid figure:nth-child(odd) img,
+  .gallery-grid figure:nth-child(even) img,
+  .project-card img,
+  .project-image {
+    height: 220px;
   }
 }
